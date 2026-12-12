@@ -17,6 +17,18 @@ My work focuses on efficient deep learning, reproducible evaluation, memory-cons
 - [Adaptive halting in looped language models](https://github.com/lonewolf15116/lookahead-halting) — frozen Ouro-1.4B evaluation of operating-point selection rules, with numerical audit and explicit reproducibility boundaries ([preprint](https://arxiv.org/abs/2611.02333)).
 - [GA vs random search HPO](https://github.com/lonewolf15116/ga-vs-random-search-hpo) — budget-matched MSc dissertation experiments.
 
+## Publications
+
+Five sole-authored arXiv preprints (not peer-reviewed acceptance):
+
+- [When Zero Is Competitive: A Descriptive Pilot of Transformer and Gate-Graph Surrogates on Random-Angle Quantum Circuits](https://arxiv.org/abs/2611.19985)
+- [When Does Adaptive Halting Win? Selection Rules Matter in Looped Language Models](https://arxiv.org/abs/2611.02333)
+- [When More Memory Fails: Hidden Feasibility Holes in Dynamic Tensor Rematerialization](https://arxiv.org/abs/2610.14369)
+- [History, Adaptation, and Hidden Gain: Two Prospective Tests of Learned Predictive Control in a Synthetic Neural Population](https://arxiv.org/abs/2610.14368)
+- [Deterministic Regime Switching and Feasibility Inversion in Dynamic Tensor Rematerialization](https://arxiv.org/abs/2609.31250)
+
+Earlier co-authored conference paper: *Intuitive Voice Controlled Robot for Obstacle, Smoke and Fire Detection for Physically Challenged People*, IEEE ICOEI 2020.
+
 ## Selected engineering projects
 
 - [Veridex](https://veridex.fyi) — concurrent LLM strategy critique.
