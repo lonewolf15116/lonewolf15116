@@ -1,28 +1,31 @@
 # Hi, I'm Mahesh Reddy Pagadala 👋
 
-🎓 MSc Artificial Intelligence  
-🔬 Interested in ML systems, efficient deep learning, and AI engineering
+AI engineer and independent ML systems researcher · MSc Artificial Intelligence, Aston University
 
-My current research focuses on memory management for deep neural network
-training, particularly Dynamic Tensor Rematerialization (DTR) under
-memory-constrained execution.
+My work focuses on efficient deep learning, reproducible evaluation, memory-constrained execution and numerical correctness in training runtimes.
 
-## Research interests
+[Portfolio](https://lonewolf15116.github.io/) · [LinkedIn](https://www.linkedin.com/in/mahesh-reddy-pagadala) · [arXiv author search](https://arxiv.org/search/?searchtype=author&query=Pagadala%2C+M+R)
 
-- ML Systems
-- Efficient Deep Learning
-- DNN Training & Memory Management
-- Dynamic Tensor Rematerialization
-- Deep Learning Systems
+## Open-source contributions
 
-## Selected work
+- **PyTorch runtime correctness (December 2026)** — independently reproduced an existing SAC–Inductor silent corruption defect on Windows CPU (PyTorch 2.15.0). Compiled and ordinary checkpointing controls passed; SAC produced incorrect input and weight gradients despite correct forward output. [Cache reproduction](https://github.com/pytorch/pytorch/issues/201158#issuecomment-7638482830) · [Gradient diagnostics](https://github.com/pytorch/pytorch/issues/201158#issuecomment-7639491247). Issue contributions, not a merged patch.
 
-- **DTR Regime Switching** — investigating deterministic feasibility
-  failures in Dynamic Tensor Rematerialization
-- **GA vs Random Search HPO** — experimental comparison of optimisation
-  strategies for deep-learning hyperparameter search
-- **Veridex** — AI/software project exploring independent model critique
+## Selected research
+
+- [DTR regime switching](https://github.com/lonewolf15116/dtr-regime-switching) — deterministic feasibility inversion and recomputation overhead in simulator traces ([preprint](https://arxiv.org/abs/2609.31250)).
+- [DTR stability](https://github.com/lonewolf15116/dtr-stability) — audited simulator follow-up with confirmed feasibility holes on ResNet-32, InceptionV4 and U-Net; no real-GPU claim.
+- [Adaptive halting in looped language models](https://github.com/lonewolf15116/lookahead-halting) — frozen Ouro-1.4B evaluation of operating-point selection rules, with numerical audit and explicit reproducibility boundaries ([preprint](https://arxiv.org/abs/2611.02333)).
+- [GA vs random search HPO](https://github.com/lonewolf15116/ga-vs-random-search-hpo) — budget-matched MSc dissertation experiments.
+
+## Selected engineering projects
+
+- [Veridex](https://veridex.fyi) — concurrent LLM strategy critique.
+- [PaperTrail](https://github.com/lonewolf15116/papertrail) — evidence-grounded retrieval evaluation and CI gates.
 
 ## Tech
 
-Python • PyTorch • Deep Learning • Machine Learning • Git • Linux
+Python · PyTorch · NumPy · FastAPI · TypeScript · React · Git · CI · Windows/Linux
+
+Open to UK AI/ML engineering, research engineering and funded PhD opportunities.
+
+*Updated 12 December 2026. Preprints are not peer-reviewed acceptance; diagnostic contributions are not original bug discovery or merged fixes.*
