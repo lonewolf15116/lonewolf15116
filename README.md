@@ -6,17 +6,17 @@ My work focuses on efficient deep learning, reproducible evaluation, memory-cons
 
 [Portfolio](https://lonewolf15116.github.io/) · [LinkedIn](https://www.linkedin.com/in/mahesh-reddy-pagadala) · [arXiv author search](https://arxiv.org/search/?searchtype=author&query=Pagadala%2C+M+R)
 
-## Research philosophy: Steady Aim Loop (SAL V3)
+## Research philosophy: Steady Aim Loop (SAL V4)
 
 > Hold the goal steady; let evidence change the route.
 
-SAL V3 is my flagship research and engineering philosophy: master a validated mechanism through deliberate practice, strategic precision and repeatable verification rather than proliferating untested approaches.
+SAL V4 is my flagship research and engineering philosophy: master a validated mechanism through deliberate practice, strategic precision and repeatable verification rather than proliferating untested approaches.
 
-**Aim → Protect → Prepare → Diagnose → Reframe → Orchestrate → Test → Decide → Compound**
+**Aim → Protect → Prepare → Diagnose → Challenge → Reframe → Orchestrate → Test → Decide → Compound**
 
 Correctness before optimality. Reliability before expansion. Evidence before adaptation. Precision before frequency. Every cycle should leave behind stronger capabilities, even when a hypothesis fails.
 
-[Read the complete SAL V3 framework](STEADY_AIM_LOOP.md).
+[Read the complete SAL V4 framework](STEADY_AIM_LOOP.md).
 
 ## Open-source contributions
 
@@ -52,4 +52,4 @@ Python · PyTorch · NumPy · FastAPI · TypeScript · React · Git · CI · Win
 
 Open to UK AI/ML engineering, research engineering and funded PhD opportunities.
 
-*Updated 15 December 2026. Preprints are not peer-reviewed acceptance; diagnostic contributions are not original bug discovery or merged fixes.*
+*Updated 25 December 2026. Preprints are not peer-reviewed acceptance; diagnostic contributions are not original bug discovery or merged fixes.*
