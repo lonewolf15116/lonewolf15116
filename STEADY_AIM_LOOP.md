@@ -1,8 +1,8 @@
-# Steady Aim Loop (SAL V3)
+# Steady Aim Loop (SAL V4)
 
 **Flagship research and engineering philosophy of Mahesh Reddy Pagadala**
 
-Version 3.0 · 15 December 2026
+Version 4.0 · 25 December 2026
 
 > Hold the goal steady; let evidence change the route.
 
@@ -18,7 +18,7 @@ The Steady Aim Loop is an evidence-led decision framework for pursuing consequen
 - **Compounding capability.** Preserve reusable knowledge, tooling, and lessons from both successes and failures.
 - **Integrity throughout.** State uncertainty, respect ethical and operational constraints, and never confuse process completion with scientific discovery.
 
-## The nine stages
+## The ten stages
 
 | Stage | Responsibility | Required outcome |
 | --- | --- | --- |
@@ -26,18 +26,20 @@ The Steady Aim Loop is an evidence-led decision framework for pursuing consequen
 | 2. Protect | Identify risks to time, resources, safety and credibility; preserve an exit route. | Risk budget and stopping conditions. |
 | 3. Prepare | Separate verified facts, assumptions and unknowns; gather decision-relevant evidence. | Evidence inventory and unresolved questions. |
 | 4. Diagnose | Identify mechanisms, bottlenecks, competing explanations and falsifiers. | Testable diagnosis and strong alternatives. |
-| 5. Reframe | Challenge the formulation and redesign the approach if it does not answer the real question. | Justified problem formulation; no retrospective moving of goalposts. |
-| 6. Orchestrate | Work backwards from the goal, sequence dependencies, allocate resources and anticipate second-order effects. | Coherent, high-leverage execution plan with contingencies. |
-| 7. Test | Run the smallest informative, reversible experiment with appropriate controls and predefined criteria. | Reproducible evidence, including negative results. |
-| 8. Decide | Compare evidence against the criteria; continue, revise, abstain or stop. | Recorded decision, rationale and scope. |
-| 9. Compound | Convert validated findings and failures into reusable infrastructure, knowledge and capabilities. | Durable artifacts and lessons for the next cycle. |
+| 5. Challenge | Distinguish binding constraints from conventions and untested assumptions. Preserve the objective and safeguards. | Record which constraints must hold and what evidence would justify changing the others. |
+| 6. Reframe | Redesign the approach if it does not answer the real question. | Justified problem formulation; no retrospective moving of goalposts. |
+| 7. Orchestrate | Work backwards from the goal, sequence dependencies, allocate resources and anticipate second-order effects. | Coherent, high-leverage execution plan with contingencies. |
+| 8. Test | Run the smallest informative, reversible experiment with appropriate controls and predefined criteria. | Reproducible evidence, including negative results. |
+| 9. Decide | Compare evidence against the criteria; continue, revise, abstain or stop. | Recorded decision, rationale and scope. |
+| 10. Compound | Convert validated findings and failures into reusable infrastructure, knowledge and capabilities. | Durable artifacts and lessons for the next cycle. |
 
 ```mermaid
 flowchart TD
     A[Aim] --> B[Protect]
     B --> C[Prepare]
     C --> D[Diagnose]
-    D --> E[Reframe]
+    D --> X[Challenge]
+    X --> E[Reframe]
     E --> F[Orchestrate]
     F --> G[Test]
     G --> H[Decide]
@@ -63,6 +65,7 @@ For consequential decisions, record:
 
 - Objective and success criteria.
 - Known facts, assumptions, unknowns and risk limits.
+- Constraints questioned, evidence for each and safeguards retained.
 - Alternatives, falsifiers and chosen execution sequence.
 - Experiment, controls, predefined decision criteria and observed evidence.
 - Disposition: continue, revise, abstain or stop.
@@ -71,7 +74,7 @@ For consequential decisions, record:
 
 ## Application
 
-SAL V3 is domain-independent. In machine learning it may govern runtime correctness, reproducible evaluation or adaptive computation; in quantitative modelling it may govern statistical validity, uncertainty and regime-dependent reliability. It does not prescribe any single algorithm or guarantee successful outcomes.
+SAL V4 is domain-independent. In machine learning it may govern runtime correctness, reproducible evaluation or adaptive computation; in quantitative modelling it may govern statistical validity, uncertainty and regime-dependent reliability. It does not prescribe any single algorithm or guarantee successful outcomes.
 
 This document describes an adopted personal methodology and synthesis of established research, engineering and decision-making practices. It does not claim that the individual methods are novel scientific inventions or that the framework itself has been independently validated.
 
